@@ -1,4 +1,4 @@
-/* Layout scoped to the reno.com case study. */
+/* Layout scoped to the RenovAI case study. */
 .case-intro.reno-intro{max-width:none;padding:34px 0 42px}
 .reno-hero{display:grid;grid-template-columns:minmax(240px,.68fr) minmax(0,1.32fr);gap:38px;align-items:center}
 .reno-hero-copy{min-width:0}
